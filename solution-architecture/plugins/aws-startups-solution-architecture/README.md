@@ -32,7 +32,7 @@ Each skill is chosen because neither neighbor covers it and each is a recurring 
 | `self-hosted-llm-batch-inference` | Recurring, latency-tolerant offline inference for a 1B to 8B open-weight model on AWS Batch with Amazon ECS Managed Instances Spot: no idle GPU between runs, and automatic recovery from Spot interruption. |
 | `cost-regression-check`           | Cost of an infrastructure change on its pull request, before apply: fixed floor added and cost per unit at list price before credits, against absolute thresholds from the company's own ceiling.            |
 | `hcls-stack-check`                | Per-resource HIPAA Eligible Services membership and EU region residency, from an account's resource inventory (AWS Resource Explorer or a local export). A factual check, not a compliance verdict.          |
-| `self-hosted-llm-serving`         | Serving an open-weight or fine-tuned LLM on vLLM or SGLang with no committed GPU fleet: a break-even against managed options, one GPU before two, adapters on one base model, and the idle floor.            |
+| `self-hosted-llm-serving`         | Serving an open-weight LLM on vLLM or SGLang from a fixed cost ceiling: the break-even against per-token and scale-to-zero managed options, and one warm replica or scale to zero priced against cold start. |
 
 `agentcore-patterns` is also the layout exemplar: a thin `SKILL.md` router with the depth in `references/`. That is the intended shape for this plugin, since solution-architecture content is mostly reference material.
 
